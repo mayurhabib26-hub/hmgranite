@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-accent: 'Montserrat', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0c0d0e;
+    color: #e5e3df;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-accent {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Custom stone subtle grain / luxury aesthetic */
+.stone-border {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.stone-border-gold {
+  border-color: rgba(197, 168, 128, 0.25);
+}
+
+.bg-stone-surface {
+  background-color: #141517;
+}
+
+.bg-stone-deep {
+  background-color: #0e0f11;
+}
+
+.bg-stone-card {
+  background-color: #16181b;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f5e6cf 0%, #c5a880 50%, #9e7f55 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hide scrollbar for clean horizontal galleries */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
